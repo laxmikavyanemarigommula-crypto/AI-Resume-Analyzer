@@ -1,0 +1,1 @@
+"""Test suite for AI-Powered Resume Analyzer & Career Recommendation System."""

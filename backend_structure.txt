@@ -1,0 +1,275 @@
+Folder PATH listing for volume Windows
+Volume serial number is 2220-8911
+C:\USERS\VIGNE\DOWNLOADS\AI-RESUME-ANALYZER\BACKEND
++---.pytest_cache
+|   \---v
+|       \---cache
++---.venv
+|   +---Include
+|   \---Lib
+|       \---site-packages
+|           +---annotated_doc
+|           |   \---__pycache__
+|           +---annotated_doc-0.0.7.dist-info
+|           |   \---licenses
+|           +---annotated_types
+|           |   \---__pycache__
+|           +---annotated_types-0.8.0.dist-info
+|           |   \---licenses
+|           \---anthropic
+|               +---lib
+|               |   +---aws
+|               |   |   \---__pycache__
+|               |   +---bedrock
+|               |   |   \---__pycache__
+|               |   +---credentials
+|               |   |   \---__pycache__
+|               |   +---environments
+|               |   |   \---__pycache__
+|               |   +---google_cloud
+|               |   |   \---__pycache__
+|               |   +---middleware
+|               |   |   \---__pycache__
+|               |   +---sessions
+|               |   |   \---__pycache__
+|               |   +---streaming
+|               |   |   \---__pycache__
+|               |   +---threads
+|               |   |   \---__pycache__
+|               |   +---tools
+|               |   |   +---_toolsets
+|               |   |   |   \---__pycache__
+|               |   |   \---__pycache__
+|               |   +---vertex
+|               |   |   \---__pycache__
+|               |   +---_extras
+|               |   |   \---__pycache__
+|               |   +---_parse
+|               |   |   \---__pycache__
+|               |   +---_tracing
+|               |   |   \---__pycache__
+|               |   \---__pycache__
+|               +---resources
+|               |   +---beta
+|               |   |   +---agents
+|               |   |   |   \---__pycache__
+|               |   |   +---bedrock
+|               |   |   |   +---agents
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---memory_stores
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---sessions
+|               |   |   |   |   +---threads
+|               |   |   |   |   |   \---__pycache__
+|               |   |   |   |   \---__pycache__
+|               |   |   |   \---__pycache__
+|               |   |   +---compliance
+|               |   |   |   +---review
+|               |   |   |   |   \---__pycache__
+|               |   |   |   \---__pycache__
+|               |   |   +---environments
+|               |   |   |   \---__pycache__
+|               |   |   +---memory_stores
+|               |   |   |   \---__pycache__
+|               |   |   +---messages
+|               |   |   |   \---__pycache__
+|               |   |   +---organization
+|               |   |   |   +---analytics
+|               |   |   |   |   +---apps
+|               |   |   |   |   |   +---chat
+|               |   |   |   |   |   |   \---__pycache__
+|               |   |   |   |   |   \---__pycache__
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---apps
+|               |   |   |   |   +---projects
+|               |   |   |   |   |   \---__pycache__
+|               |   |   |   |   +---project_tag_keys
+|               |   |   |   |   |   \---__pycache__
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---claude_code
+|               |   |   |   |   +---managed_settings
+|               |   |   |   |   |   \---__pycache__
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---claude_tag
+|               |   |   |   |   +---bundles
+|               |   |   |   |   |   \---__pycache__
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---connectors
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---connector_requests
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---federation
+|               |   |   |   |   +---rules
+|               |   |   |   |   |   \---__pycache__
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---plugins
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---providers
+|               |   |   |   |   +---google
+|               |   |   |   |   |   +---projects
+|               |   |   |   |   |   |   \---__pycache__
+|               |   |   |   |   |   \---__pycache__
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---rbac_groups
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---rbac_roles
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---service_accounts
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---spend_limits
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---telemetry_destinations
+|               |   |   |   |   \---__pycache__
+|               |   |   |   +---workspaces
+|               |   |   |   |   \---__pycache__
+|               |   |   |   \---__pycache__
+|               |   |   +---sessions
+|               |   |   |   +---threads
+|               |   |   |   |   \---__pycache__
+|               |   |   |   \---__pycache__
+|               |   |   +---skills
+|               |   |   |   \---__pycache__
+|               |   |   +---tunnels
+|               |   |   |   \---__pycache__
+|               |   |   +---user_profiles
+|               |   |   |   +---providers
+|               |   |   |   |   +---google
+|               |   |   |   |   |   \---__pycache__
+|               |   |   |   |   \---__pycache__
+|               |   |   |   \---__pycache__
+|               |   |   +---vaults
+|               |   |   |   \---__pycache__
+|               |   |   \---__pycache__
+|               |   +---messages
+|               |   |   \---__pycache__
+|               |   +---organization
+|               |   |   +---analytics
+|               |   |   |   +---apps
+|               |   |   |   |   +---chat
+|               |   |   |   |   |   \---__pycache__
+|               |   |   |   |   \---__pycache__
+|               |   |   |   \---__pycache__
+|               |   |   +---federation
+|               |   |   |   +---rules
+|               |   |   |   |   \---__pycache__
+|               |   |   |   \---__pycache__
+|               |   |   +---rbac_groups
+|               |   |   |   \---__pycache__
+|               |   |   +---rbac_roles
+|               |   |   |   \---__pycache__
+|               |   |   +---service_accounts
+|               |   |   |   \---__pycache__
+|               |   |   +---spend_limits
+|               |   |   |   \---__pycache__
+|               |   |   +---workspaces
+|               |   |   |   \---__pycache__
+|               |   |   \---__pycache__
+|               |   +---skills
+|               |   |   \---__pycache__
+|               |   +---user_profiles
+|               |   |   \---__pycache__
+|               |   \---__pycache__
+|               +---tools
+|               |   \---__pycache__
+|               \---types
+|                   +---beta
+|                   |   +---agents
+|                   |   |   \---__pycache__
+|                   |   +---bedrock
+|                   |   |   +---agents
+|                   |   |   |   \---__pycache__
+|                   |   |   +---memory_stores
+|                   |   |   |   \---__pycache__
+|                   |   |   +---sessions
+|                   |   |   |   +---threads
+|                   |   |   |   |   \---__pycache__
+|                   |   |   |   \---__pycache__
+|                   |   |   \---__pycache__
+|                   |   +---compliance
+|                   |   |   +---review
+|                   |   |   |   \---__pycache__
+|                   |   |   \---__pycache__
+|                   |   +---environments
+|                   |   |   \---__pycache__
+|                   |   +---memory_stores
+|                   |   |   \---__pycache__
+|                   |   +---messages
+|                   |   |   \---__pycache__
+|                   |   +---organization
+|                   |   |   +---analytics
+|                   |   |   |   +---apps
+|                   |   |   |   |   +---chat
+|                   |   |   |   |   |   \---__pycache__
+|                   |   |   |   |   \---__pycache__
+|                   |   |   |   \---__pycache__
+|                   |   |   +---apps
+|                   |   |   |   +---projects
+|                   |   |   |   |   \---__pycache__
+|                   |   |   |   +---project_tag_keys
+|                   |   |   |   |   \---__pycache__
+|                   |   |   |   \---__pycache__
+|                   |   |   +---claude_code
+|                   |   |   |   +---managed_settings
+|                   |   |   |   |   \---__pycache__
+|                   |   |   |   \---__pycache__
+|                   |   |   +---claude_tag
+|                   |   |   |   +---bundles
+|                   |   |   |   |   \---__pycache__
+|                   |   |   |   \---__pycache__
+|                   |   |   +---connectors
+|                   |   |   |   \---__pycache__
+|                   |   |   +---connector_requests
+|                   |   |   |   \---__pycache__
+|                   |   |   +---federation
+|                   |   |   |   +---rules
+|                   |   |   |   |   \---__pycache__
+|                   |   |   |   \---__pycache__
+|                   |   |   +---plugins
+|                   |   |   |   \---__pycache__
+|                   |   |   +---providers
+|                   |   |   |   +---google
+|                   |   |   |   |   +---projects
+|                   |   |   |   |   |   \---__pycache__
+|                   |   |   |   |   \---__pycache__
+|                   |   |   |   \---__pycache__
+|                   |   |   +---rbac_groups
+|                   |   |   |   \---__pycache__
+|                   |   |   +---rbac_roles
+|                   |   |   |   \---__pycache__
+|                   |   |   +---service_accounts
+|                   |   |   |   \---__pycache__
+|                   |   |   +---spend_limits
+|                   |   |   |   \---__pycache__
+|                   |   |   +---telemetry_destinations
+|                   |   |   |   \---__pycache__
+|                   |   |   +---workspaces
+|                   |   |   |   \---__pycache__
+|                   |   |   \---__pycache__
+|                   |   +---sessions
+|                   |   |   +---threads
+|                   |   |   |   \---__pycache__
+|                   |   |   \---__pycache__
+|                   |   +---skills
+|                   |   |   \---__pycache__
+|                   |   +---tunnels
+|                   |   |   \---__pycache__
+|                   |   +---user_profiles
+|                   |   |   +---providers
+|                   |   |   |   +---google
+|                   |   |   |   |   \---__pycache__
+|                   |   |   |   \---__pycache__
+|                   |   |   \---__pycache__
+|                   |   +---vaults
+|                   |   |   \---__pycache__
+|                   |   \---__pycache__
+|                   +---messages
+|                   |   \---__pycache__
+|                   \---organization
+|                       +---analytics
+|                       |   +---apps
+|                       |   |   +---chat
+|                       |   |   |   \---__pycache__
+|                       |   |   \---__pycache__
+|                       |   \---__pycache__
+|                       \---federation
+\---app
