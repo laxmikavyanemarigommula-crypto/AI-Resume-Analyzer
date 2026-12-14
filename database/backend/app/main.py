@@ -51,3 +51,10 @@ def create_app() -> FastAPI:
 
 
 app = create_app()
+
+@app.get("/")
+def home():
+    return {
+        "message": "AI Resume Analyzer API is running successfully!",
+        "status": "success"
+    }
